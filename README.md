@@ -1,10 +1,10 @@
 # Anti-Slop Website System (Google Gemini 4 Neon)
 
-Stop generating generic dark-wireframe templates and fake SVG product drawings. This repository gives you the universal **[`SKILL.md`](https://github.com/johanjomet/anti-slop-web-design/blob/main/SKILL.md)** design ruleset and the **4-step prompt system** for building editorial, studio-grade websites with **Google Gemini 4 Neon (Task Mode)**.
+Stop generating generic dark-wireframe templates and fake SVG product drawings. This repository gives you the universal **[`SKILL.md`](https://github.com/johanjomet/anti-slop-web-design-yt1/blob/main/SKILL.md)** design ruleset and the **4-step prompt system** for building editorial, studio-grade websites with **Google Gemini 4 Neon (Task Mode)**.
 
-> **Watch the full tutorial on YouTube:** [Stop Building AI Slop Websites: The Gemini 4 Neon System](YOUR_YOUTUBE_VIDEO_URL)
+> **Watch the full tutorial on YouTube:** [Stop Building AI Slop Websites: The Gemini 4 Neon System](https://youtu.be/mWLy7gBWBzo)
 >
-> **Download the Universal Skill File:** [`SKILL.md`](https://github.com/johanjomet/anti-slop-web-design/blob/main/SKILL.md) *(Click Raw -> Save as `SKILL.md`)*
+> **Download the Universal Skill File:** [`SKILL.md`](https://github.com/johanjomet/anti-slop-web-design-yt1/blob/main/SKILL.md) *(Click Raw -> Save as `SKILL.md`)*
 
 ## Why Default AI Websites Look Like Slop
 
@@ -13,11 +13,11 @@ Even frontier models fall back to safe clichés when given a 1-line prompt:
 2. **Fake thin-line SVG drawings** instead of real, consistent product photography
 3. **Zero art direction**—no locked palette, typography ceiling, or above-the-fold discipline
 
-This system eliminates all three by locking **real visual references**, a **strict [`SKILL.md`](https://github.com/johanjomet/anti-slop-web-design/blob/main/SKILL.md) ruleset**, and **matched photography** *before* a single line of HTML is written.
+This system eliminates all three by locking **real visual references**, a **strict [`SKILL.md`](https://github.com/johanjomet/anti-slop-web-design-yt1/blob/main/SKILL.md) ruleset**, and **matched photography** *before* a single line of HTML is written.
 
 ## Quick Start (5 Steps)
 
-1. **Download [`SKILL.md`](https://github.com/johanjomet/anti-slop-web-design/blob/main/SKILL.md)** from this repo.
+1. **Download [`SKILL.md`](https://github.com/johanjomet/anti-slop-web-design-yt1/blob/main/SKILL.md)** from this repo.
 2. **Steal real taste first:** Open Pinterest (or Godly / SiteInspire) and save **3 real editorial website screenshots** matching your brand's physical feel:
    - **Reference 1:** Hero staging & product/angle switcher
    - **Reference 2:** Dark contrast craftsmanship & interactive specs band
@@ -74,7 +74,7 @@ Audit the rendered website like a senior Swiss art director at both 1440px deskt
 
 ## Exact Example Prompts from the Video (VERA Optics)
 
-Want to recreate the exact luxury mechanical camera site shown in the tutorial? Upload [`SKILL.md`](https://github.com/johanjomet/anti-slop-web-design/blob/main/SKILL.md) + 3 editorial camera references (Leica, Hasselblad, MONTRA) and run these 3 prompts in order:
+Want to recreate the exact luxury mechanical camera site shown in the tutorial? Upload [`SKILL.md`](https://github.com/johanjomet/anti-slop-web-design-yt1/blob/main/SKILL.md) + 3 editorial camera references (Leica, Hasselblad, MONTRA) and run these 3 prompts in order:
 
 **1. Art Direction Lock:**
 ```text
